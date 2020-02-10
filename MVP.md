@@ -5,6 +5,7 @@
 * sign in/out
 * demo log in
 * cannot listen to music/upload without logging in
+
 3.CRUD for songs/listen to songs (2 days)
 * user can CRUD and play Music when logged in
 4. continuous playing (2 days)

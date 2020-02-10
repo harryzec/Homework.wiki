@@ -29,8 +29,8 @@
 * get /api/recent_plays - (returns recent Plays )
 
 ## Users
-GET /api/users/:userId - (returns user's profile)
-POST /api/users - (create an account)
+* GET /api/users/:userId - (returns user's profile)
+* POST /api/users - (create an account)
 
 ## session
 * POST /api/session - log in
